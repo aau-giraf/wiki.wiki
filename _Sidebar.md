@@ -1,1 +1,1 @@
-[Design guide colors](https://github.com/aau-giraf/wiki/blob/master/design_guide/colors.md)
+[Design guide](https://github.com/aau-giraf/wiki/blob/master/design_guide/design_guide.md)
