@@ -1,1 +1,0 @@
-[Design guide](https://github.com/aau-giraf/wiki/tree/master/design_guide/Icons.md)
